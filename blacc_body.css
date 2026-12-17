@@ -16,6 +16,143 @@ body {
 }
 
 
+    	
+.dark-mode {
+  
+  --bg-page: black;
+  --accent-text: white;
+  --accent-button: red;
+  --accent-highlight: blue;
+  --accent-icon: white;
+  --accent-sidenav: blue;
+  --accent-secondary: #FF0000;
+  --accent-container: black;
+  --accent-searchbar: #FF000080;
+        }
+    
+
+    	
+.green-goblin {
+  
+  --bg-page: black;
+  --accent-text: red;
+  --accent-button: green;
+  --accent-highlight: green;
+  --accent-icon: green;
+  --accent-sidenav: black;
+  --accent-secondary: black;
+  --accent-container: black;
+  --accent-searchbar: black;
+        }
+    
+    
+
+    	
+.mario {
+  
+  --bg-page: yellow;
+  --accent-text: white;
+  --accent-button: brown;
+  --accent-highlight: white;
+  --accent-icon: white;
+  --accent-sidenav: red;
+  --accent-secondary: brown;
+  --accent-container: red;
+  --accent-searchbar: red;
+        }
+    
+
+    	
+.mob-psycho {
+  
+  --bg-page: red;
+  --accent-text: #FFFFFF;
+  --accent-button: #D4AF37;
+  --accent-highlight: #d4af37;
+  --accent-icon: #ff153f;
+  --accent-sidenav: #4d4dff;
+  --accent-secondary: #d4af37;
+  --accent-container:  #00000080;
+  --accent-searchbar: grey;
+        }
+
+    	
+.cheetos {
+  
+  --bg-page: red;
+  --accent-text: yellow;
+  --accent-button: black;
+  --accent-highlight: yellow;
+  --accent-icon: black;
+  --accent-sidenav: red;
+  --accent-secondary: yellow;
+  --accent-container:  orange;
+  --accent-searchbar: red;
+        }
+    
+
+    	
+.lacc {
+  
+  --bg-page: white;
+  --accent-text: white;
+  --accent-button: white;
+  --accent-highlight: white;
+  --accent-icon: white;
+  --accent-sidenav: red;
+  --accent-secondary: blue;
+  --accent-container:  blue;
+  --accent-searchbar: red;
+        }
+    
+
+    	
+.black-power {
+  
+  --bg-page: black;
+  --accent-text: white;
+  --accent-button: black;
+  --accent-highlight: white;
+  --accent-icon: black;
+  --accent-sidenav: black;
+  --accent-secondary: white;
+  --accent-container:  #00000080;
+  --accent-searchbar: black;
+        }
+    
+    
+
+    	
+.money {
+  
+  --bg-page: white;
+  --accent-text: white;
+  --accent-button: green;
+  --accent-highlight: white;
+  --accent-icon: black;
+  --accent-sidenav: black;
+  --accent-secondary: white;
+  --accent-container:  #7b9a6d;
+  --accent-searchbar: black;
+        }
+    
+    
+
+    	
+.steviewc {
+  
+  --bg-page: #a7e0b8;
+  --accent-text: #000000;
+  --accent-button: #369f55;
+  --accent-highlight: #6cd46c;
+  --accent-icon: #2d8447;
+  --accent-sidenav: #30a630;
+  --accent-secondary: #246a39;
+  --accent-container:  #5fc87e;
+  --accent-searchbar: #12351c;
+        }
+    
+    
 
 	}
 img {

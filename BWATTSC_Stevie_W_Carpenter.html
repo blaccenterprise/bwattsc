@@ -9596,6 +9596,7 @@ height: 50px;
         color: var(--accent-text);
         background: linear-gradient(185deg, black, silver);
               text-decoration: none;
+              display:none;
               ">Elijah Rich</button>
       </ul>
   </nav>    
@@ -18387,7 +18388,7 @@ width: 450px;
                 <h2>All Contacts</h2>
                 
                 <!-- Contact Card 1 -->
-                <div class="contact-card">
+                <div class="contact-card" style="display: none;">
                     <div class="avatar">JD</div>
                     <div class="info">
                         <h3>Elijah Rich</h3>
@@ -18398,7 +18399,7 @@ width: 450px;
                 </div>
                 
                 <!-- Contact Card 1 -->
-                <div class="contact-card">
+                <div class="contact-card" style="display: none;">
                     <div class="avatar">JD</div>
                     <div class="info">
                         <h3>Demoise Payne</h3>
@@ -18409,7 +18410,7 @@ width: 450px;
                 </div>
                 
                 <!-- Contact Card 1 -->
-                <div class="contact-card">
+                <div class="contact-card" style="display: none;">
                     <div class="avatar">JD</div>
                     <div class="info">
                         <h3>Deon Brooks</h3>
@@ -18594,7 +18595,7 @@ width: 450px;
 <br>
             
             <!-- Contacts Grid/List -->
-            <section id="important" class="contacts-grid">
+            <section id="important" class="contacts-grid" style="display: none;">
                 <h2>Important Contacts</h2>
                 <!-- Contact Card 1 -->
                 <div class="contact-card">
@@ -18782,10 +18783,10 @@ width: 450px;
 <br>
             
             <!-- Contacts Grid/List -->
-            <section id="recent-calls" class="contacts-grid">
+            <section id="recent-calls" class="contacts-grid" style="display: none;">
                 <h2>Recent Calls</h2>
                 <!-- Contact Card 1 -->
-                <div class="contact-card">
+                <div class="contact-card" style="display: none;">
                     <div class="avatar">ER</div>
                     <div class="info">
                         <h3>Elijah Rich</h3>
@@ -18974,9 +18975,104 @@ function newElementcallhistory() {
   <div >
   <h2>UI Appearance</h2>
   <p>Customize your phone theme</p>
+        <a  class=" bottom-middle-3" onclick="greengoblin()" target="content" title=".................Green Goblin"><i class="material-icons" style="color:green" >Green Goblin </i></a>
+
+
+    <!-- green-goblin -->
+    
+              <script>
+function greengoblin() {
+   var element = document.body;
+   element.classList.toggle("green-goblin");
+}
+</script>
+
+          <a  class=" bottom-left" onclick="mario()" target="content" target="content" title="................. Mario"><i class="material-icons " >Mario</i></a>
+
+    <!-- mario -->
+    
+              <script>
+function mario() {
+   var element = document.body;
+   element.classList.toggle("mario");
+}
+</script>
+          <a  class=" bottom-middle-4" onclick="mobpsycho()" target="content" title=".................Mob Psycho"><i class="material-icons " >Mob Psycho</i></a>
+
+    <!-- mob-psycho -->
+    
+              <script>
+function mobpsycho() {
+   var element = document.body;
+   element.classList.toggle("mob-psycho");
+}
+</script>          <a  class=" bottom-middle-5" onclick="cheetos()" target="content" title=".................Cheetos"><i class="material-icons " >Cheetos</i></a>
+
+          
+    <!-- cheetos -->
+    
+              <script>
+function cheetos() {
+   var element = document.body;
+   element.classList.toggle("cheetos");
+}
+</script>
+          <a  class=" bottom-middle"onclick="lacc()" target="content" title=".................Los Angeles City College"><i class="material-icons " >Los Angeles City College</i></a>
+          
+          
+    <!-- lacc -->
+    
+              <script>
+function lacc() {
+   var element = document.body;
+   element.classList.toggle("lacc");
+}
+</script>
+          <a  class=" bottom-middle-6"   class=" bottom-middle"onclick="blackpower()" target="content" title=".................BLACC Power"><i class="material-icons " >B.L.A.C.C. Power</i></a>
+          
+          
+    <!-- lacc -->
+    
+              <script>
+function blackpower() {
+   var element = document.body;
+   element.classList.toggle("black-power");
+}
+</script>
+          
+          <a  class=" bottom-middle-7"  class=" bottom-middle"onclick="money()" target="content"  title=".................Money"><i class="material-icons " >Money</i></a>
+
+    <!-- lacc -->
+    
+              <script>
+function money() {
+   var element = document.body;
+   element.classList.toggle("money");
+}
+</script>
+          <a  class=" bottom-middle-8"  class=" bottom-middle"onclick="lakers()" target="content"  title=".................Lakers"><i class="material-icons " >Lakers</i></a>  
+          
+    <!-- lacc -->
+    
+              <script>
+function lakers() {
+   var element = document.body;
+   element.classList.toggle("lakers");
+}
+</script>
+          <a  class=" bottom-middle-9"  class=" bottom-middle"onclick="computerscience()" target="content"  title=".................Computer Science"><i class="material-icons " >Computer Science</i></a>         
+         
+    <!-- lacc -->
+    
+              <script>
+function computerscience() {
+   var element = document.body;
+   element.classList.toggle("computer-science");
+}
+</script>
 </div>
       
-  <div >
+  <div>
     <label for="bg-color"><i  style="font-size: 25px;">Primary Color  </i></label>
       <br>
     <input key="bg-color" type="color" id="bg-color" value="#000000">
@@ -28527,6 +28623,12 @@ function openCity(evt, cityName) {
   <svg  style="background: linear-gradient(85deg, purple, teal); border-radius: 10%; color: white; " width="30px"   hieght="20px"  id="circle-xmark" viewBox="0 0 512 512">
 <path fill="currentColor" d="M256 512a256 256 0 1 0 0-512 256 256 0 1 0 0 512zM167 167c9.4-9.4 24.6-9.4 33.9 0l55 55 55-55c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9l-55 55 55 55c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-55-55-55 55c-9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9l55-55-55-55c-9.4-9.4-9.4-24.6 0-33.9z"/></svg>                         
       </a>
+  <a onclick="document.getElementById('bappswindow').style.display='block'">
+                
+  <svg  style="background: linear-gradient(85deg, purple, teal); border-radius: 10%; color: white" width="30px"   hieght="20px"  id="expand" viewBox="0 0 448 512">
+<path fill="currentColor" d="M32 32C14.3 32 0 46.3 0 64l0 96c0 17.7 14.3 32 32 32s32-14.3 32-32l0-64 64 0c17.7 0 32-14.3 32-32s-14.3-32-32-32L32 32zM64 352c0-17.7-14.3-32-32-32S0 334.3 0 352l0 96c0 17.7 14.3 32 32 32l96 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-64 0 0-64zM320 32c-17.7 0-32 14.3-32 32s14.3 32 32 32l64 0 0 64c0 17.7 14.3 32 32 32s32-14.3 32-32l0-96c0-17.7-14.3-32-32-32l-96 0zM448 352c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 64-64 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l96 0c17.7 0 32-14.3 32-32l0-96z"/>
+</svg>                    
+      </a>
 
 
   </div> 
@@ -28544,7 +28646,7 @@ function openCity(evt, cityName) {
 
   <div class="card picon" style="background: linear-gradient(85deg, red, blue); border-radius: 70%; height: 80px; width: 75px;">
     <br>
-  <a href="./blaccstore/BLACC_Ark/Overview.html" target="_blank">
+  <a href="./blaccstore/BLACC_Ark/Overview.html" target="bappswindow">
       
 <img  class="img" src="./BLACC_ARK_NFT.jpg" width="130px" height="150px" style="border-radius: 90%; border: solid 2.5px lightblue;   "/>
   </a>  
@@ -28569,7 +28671,7 @@ function openCity(evt, cityName) {
         <div> 
   <div class="card icon" style="background: linear-gradient(85deg, gold, black); border-radius: 70%; height: 80px; width: 75px;">
     <br>
-  <a href="./blaccstore/BLACC_Connect/Overview.html" target="_blank">
+  <a href="./blaccstore/BLACC_Connect/Overview.html" target="bappswindow">
       
 <img  class="img" src="./BLACC_Connect_NFT.jpg" width="130px" height="150px" style="border-radius: 90%; border: solid 2.5px gold;"/>
   </a>  
@@ -28593,7 +28695,7 @@ function openCity(evt, cityName) {
         <div>  
   <div class="card icon" style="background: linear-gradient(85deg, gold, black); border-radius: 70%; height: 80px; width: 75px;">
     <br>
-  <a href="./blaccstore/Database/Overview.html" target="_blank">
+  <a href="./blaccstore/Database/Overview.html" target="bappswindow">
       
 <img  class="img" src="./BLACC_Database_NFT.jpg" width="140px" height="150px" style="border-radius: 90%; padding: 5px; border: solid 2.5px gold"/>
   </a>  
@@ -28619,7 +28721,7 @@ function openCity(evt, cityName) {
         <div>  
   <div class="card icon" style="background: linear-gradient(85deg, silver, black); border-radius: 70%; height: 80px; width: 75px;">
     <br>
-  <a href="./blaccstore/Blacklining/Overview.html" target="_blank">
+  <a href="./blaccstore/Blacklining/Overview.html" target="bappswindow">
       
 <img  class="img" src="./Blacklining_NFT.jpg" width="130px" height="100px" style="border-radius: 90%; padding: 5px; border: solid 2.5px khaki"/>
   </a>  
@@ -28644,7 +28746,7 @@ function openCity(evt, cityName) {
         <div> 
   <div class="card icon" style="background: linear-gradient(85deg, gold, black); border-radius: 70%; height: 80px; width: 75px;">
     <br>
-  <a href="./blaccstore/BLACC_Music/Login.html" target="_blank">
+  <a href="./blaccstore/BLACC_Music/Login.html" target="bappswindow">
       
 <img  class="img" src="./BLACC_Music_NFT.jpg" width="130px" height="100px" style="border-radius: 90%; padding: 5px; border: solid 2.5px gold;"/>
   </a>  
@@ -28670,7 +28772,7 @@ function openCity(evt, cityName) {
         <div>  
   <div class="card icon" style="background: linear-gradient(85deg, purple, black); border-radius: 70%; height: 80px; width: 75px;">
     <br>
-  <a href="./blaccstore/BLACC_Pillars/Overview.html" target="_blank">
+  <a href="./blaccstore/BLACC_Pillars/Overview.html" target="bappswindow">
       
 <img src="./BLACC_Pillars_NFT.jpg" width="270px" height="220px" class="" style="border-radius: 90%; padding: 5px;  border: solid 2.5px purple;"/>
   </a>  
@@ -28688,7 +28790,7 @@ function openCity(evt, cityName) {
         <div> 
   <div class="card icon" style="background: linear-gradient(85deg, silver, black); border-radius: 70%; height: 80px; width: 75px;">
     <br>
-  <a href="./blaccstore/BLACChole/Overview.html" target="_blank">
+  <a href="./blaccstore/BLACChole/Overview.html" target="bappswindow">
       
 <img src="./BLACChole_NFT.jpg" width="270px" height="220px" style="border-radius: 90%; padding: 5px; border: solid 2.5px silver;"/>
   </a>  
@@ -28710,7 +28812,7 @@ function openCity(evt, cityName) {
         <div>  
   <div class="card icon" style="background: linear-gradient(85deg, gold, black); border-radius: 70%; height: 80px; width: 75px;">
     <br>
-  <a href="./blaccstore/BLACC_Message/Overview.html" target="_blank">
+  <a href="./blaccstore/BLACC_Message/Overview.html" target="bappswindow">
       
 <img src="./BLACC_Messages.jpg" width="270px" height="220px" style="border-radius: 90%; padding: 5px; border: solid 2.5px gold;"/>
   </a>  
@@ -28728,7 +28830,7 @@ function openCity(evt, cityName) {
         <div> 
   <div class="card icon" style="background: linear-gradient(85deg, gold, black); border-radius: 70%; height: 80px; width: 75px;">
     <br>
-  <a href="./blaccstore/BLACC_Email/Overview.html" target="_blank">
+  <a href="./blaccstore/BLACC_Email/Overview.html" target="bappswindow">
       
 <img src="./Email.jpg" width="270px" height="220px" style="border-radius: 90%; padding: 5px; border: solid 2.5px gold;"/>
   </a>  
@@ -28747,7 +28849,7 @@ function openCity(evt, cityName) {
         <div> 
   <div class="card icon" style="background: linear-gradient(85deg, silver, black); border-radius: 70%; height: 80px; width: 75px;">
     <br>
-  <a href="./blaccstore/Eye/Overview.html" target="_blank">
+  <a href="./blaccstore/Eye/Overview.html" target="bappswindow">
       
 <img src="./Eye.jpg" width="270px" height="220px" style="border-radius: 90%; padding: 5px; border: solid 2.5px silver;"/>
   </a>  
@@ -28766,7 +28868,7 @@ function openCity(evt, cityName) {
         <div> 
   <div class="card icon" style="background: linear-gradient(85deg, red, black); border-radius: 70%; height: 80px; width: 75px;">
     <br>
-  <a href="./blaccstore/New_Nexxus/Overview.html" target="_blank">
+  <a href="./blaccstore/New_Nexxus/Overview.html" target="bappswindow">
       
 <img src="./New_Nexxus_NFT.jpg" width="270px" height="220px" style="border-radius: 90%; padding: 5px; border: solid 2.5px red;"/>
   </a>  
@@ -28785,7 +28887,7 @@ function openCity(evt, cityName) {
       
         <div>  
   <div class="card icon" style="background: linear-gradient(85deg, lightblue, black); border-radius: 70%; height: 80px; width: 75px;">
-  <a href="./blaccstore/NFT/Overview.html" target="_blank">
+  <a href="./blaccstore/NFT/Overview.html" target="bappswindow">
       
 <img src="./NFT.jpg" width="270px" height="220px" style="border-radius: 90%; padding: 5px; border: solid 2.5px lightblue;"/>
   </a>  
@@ -28800,7 +28902,7 @@ function openCity(evt, cityName) {
         <div> 
   <div class="card icon" style="background: linear-gradient(85deg, lightblue, teal); border-radius: 70%; height: 80px; width: 75px;">
     <br>
-  <a href="./blaccstore/Oneironet/Overview.html" target="_blank">
+  <a href="./blaccstore/Oneironet/Overview.html" target="bappswindow">
       
 <img src="./OneiroNet_NFT.jpg" width="270px" height="220px" style="border-radius: 90%; padding: 5px; border: solid 2.5px lightblue;"/>
   </a>  
@@ -28816,7 +28918,7 @@ function openCity(evt, cityName) {
         <div> 
   <div class="card icon" style="background: linear-gradient(85deg, gold, black); border-radius: 70%; height: 80px; width: 75px;">
     <br>
-  <a href="./blaccstore/Pharaoh_History/Overview.html" target="_blank">
+  <a href="./blaccstore/Pharaoh_History/Overview.html" target="bappswindow">
       
 <img src="./Pharaoh_History_NFT.jpg" width="270px" height="220px" style="border-radius: 90%; padding: 5px; border: solid 2.5px gold;"/>
   </a>  
@@ -28834,7 +28936,7 @@ function openCity(evt, cityName) {
 
   <div class="card icon" style="background: linear-gradient(85deg, red, black); border-radius: 70%; height: 80px; width: 75px;">
     <br>
-  <a href="./blaccstore/Vital_Mathematics/Overview.html" target="_blank">
+  <a href="./blaccstore/Vital_Mathematics/Overview.html" target="bappswindow">
       
 <img src="./Vital_Mathematics_NFT.jpg"  width="270px" height="220px" style="border-radius: 90%; padding: 5px; border: solid 2.5px red;"/>
   </a>  
@@ -28851,7 +28953,7 @@ function openCity(evt, cityName) {
         <div> 
   <div class="card icon" style="background: linear-gradient(85deg, green, black); border-radius: 70%; height: 80px; width: 75px;">
     <br>
-  <a href="./blaccstore/Website_Inquiry/Overview.html" target="_blank">
+  <a href="./blaccstore/Website_Inquiry/Overview.html" target="bappswindow">
       
 <img src="./Website_Inquiry_NFT.jpg" width="270px" height="220px" style="border-radius: 90%; padding: 5px; border: solid 2.5px green;" />
   </a>  
@@ -28872,7 +28974,7 @@ function openCity(evt, cityName) {
         <div> 
   <div class="card icon" style="background: linear-gradient(85deg, silver, black); border-radius: 70%; height: 80px; width: 75px;">
     <br>
-  <a href="./blaccstore/BLACC_Tele/Overview.html" target="_blank">
+  <a href="./blaccstore/BLACC_Tele/Overview.html" target="bappswindow">
       
 <img src="./BLACC_Tele_NFT.jpg" width="270px" height="220px" style="border-radius: 90%; padding: 5px; border: solid 2.5px silver;"/>
   </a>  
@@ -28887,7 +28989,7 @@ function openCity(evt, cityName) {
 <br>
 <br>    <div>
   <div class="card icon" style="background: linear-gradient(85deg, black, white); border-radius: 70%; height: 80px; width: 75px;">
-  <a href="./blaccstore/BLACC_Corporation/Overview.html" target="_blank">
+  <a href="./blaccstore/BLACC_Corporation/Overview.html" target="bappswindow">
       
 <img src="./BC_ICON.jpg" width="270px" height="220px" style="border-radius: 90%; padding: 5px;border: solid 2.5px white;"/>
   </a>  
@@ -28906,6 +29008,22 @@ function openCity(evt, cityName) {
 <br>
 <br>
 <br>
+<br>
+<br>
+<br>
+    <div style="display: none;" id="bappswindow">
+         <a onclick="document.getElementById('bappswindow').style.display='none'">
+                
+  <svg  style="background: linear-gradient(85deg, purple, teal); border-radius: 10%; color: white; " width="30px"   hieght="20px"  id="circle-xmark" viewBox="0 0 512 512">
+<path fill="currentColor" d="M256 512a256 256 0 1 0 0-512 256 256 0 1 0 0 512zM167 167c9.4-9.4 24.6-9.4 33.9 0l55 55 55-55c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9l-55 55 55 55c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0l-55-55-55 55c-9.4 9.4-24.6 9.4-33.9 0s-9.4-24.6 0-33.9l55-55-55-55c-9.4-9.4-9.4-24.6 0-33.9z"/></svg>                         
+      </a>
+<br>
+<br>
+<br>
+        <iframe width="430px" height="600px" name="bappswindow">
+        
+    </iframe>
+    </div>
 <br>
 <br>
     <hr>
@@ -33884,7 +34002,7 @@ getTime(); /* Calls function immediately on load */
                         
 <br>
                         <section  style="display: none;"  id="idmessagexavierxavier"   >
-                        <iframe src="https://docs.google.com/document/d/1OSzNoC4OjJHc-aKra3WlsRSFYmBFZ40nbyw0rJqjO7c/edit?usp=sharing" width="400px" height="600px">
+                        <iframe src="https://docs.google.com/document/d/1wPV8IXynef2AWtuQIknkd0eBCpHTPtVhQxTJsZA2DpA/edit?usp=sharing" width="400px" height="600px">
                             </iframe>
                             <button onclick="getElementById('idmessagexavierxavier').style.display='none'">close</button>
 
@@ -34044,7 +34162,7 @@ getTime(); /* Calls function immediately on load */
                         
 <br>
                         <section  style="display: none;"  id="idmessagewayneruffin"   >
-                        <iframe src="https://docs.google.com/document/d/1OSzNoC4OjJHc-aKra3WlsRSFYmBFZ40nbyw0rJqjO7c/edit?usp=sharing" width="400px" height="600px">
+                        <iframe src="https://docs.google.com/document/d/1YP4G113eUO2cK_cfutEkZE3L9fLcVN3spm7aW0LjT3k/edit?usp=sharing" width="400px" height="600px">
                             </iframe>
                             <button onclick="getElementById('idmessagewayneruffin').style.display='none'">close</button>
 
@@ -34204,7 +34322,7 @@ getTime(); /* Calls function immediately on load */
                         
 <br>
                         <section  style="display: none;"  id="idmessagevalmoore"   >
-                        <iframe src="https://docs.google.com/document/d/1OSzNoC4OjJHc-aKra3WlsRSFYmBFZ40nbyw0rJqjO7c/edit?usp=sharing" width="400px" height="600px">
+                        <iframe src="https://docs.google.com/document/d/1fcWlp7YPp3JcoUOQF2pcctv8YNZKgDcK55JPHnh11LA/edit?usp=sharing" width="400px" height="600px">
                             </iframe>
                             <button onclick="getElementById('idmessagevalmoore').style.display='none'">close</button>
 
@@ -34364,7 +34482,7 @@ getTime(); /* Calls function immediately on load */
                         
 <br>
                         <section  style="display: none;"  id="idmessagetrinapayne"   >
-                        <iframe src="https://docs.google.com/document/d/1OSzNoC4OjJHc-aKra3WlsRSFYmBFZ40nbyw0rJqjO7c/edit?usp=sharing" width="400px" height="600px">
+                        <iframe src="https://docs.google.com/document/d/1j_W50zYvF5kDLQNyDCOs7z6Vmz4s8Y4lRwsEbYVmfbU/edit?usp=sharing" width="400px" height="600px">
                             </iframe>
                             <button onclick="getElementById('idmessagetrinapayne').style.display='none'">close</button>
 
@@ -34524,7 +34642,7 @@ getTime(); /* Calls function immediately on load */
                         
 <br>
                         <section  style="display: none;"  id="idmessagetimothyburnett"   >
-                        <iframe src="https://docs.google.com/document/d/1OSzNoC4OjJHc-aKra3WlsRSFYmBFZ40nbyw0rJqjO7c/edit?usp=sharing" width="400px" height="600px">
+                        <iframe src="https://docs.google.com/document/d/1gMc3fhvUeZbZxfHy1rSCQ2dI0hj3ieHZDLE5BY-9U8A/edit?usp=sharing" width="400px" height="600px">
                             </iframe>
                             <button onclick="getElementById('idmessagetimothyburnett').style.display='none'">close</button>
 
@@ -34684,7 +34802,7 @@ getTime(); /* Calls function immediately on load */
                         
 <br>
                         <section  style="display: none;"  id="idmessageteddyberlin"   >
-                        <iframe src="https://docs.google.com/document/d/1OSzNoC4OjJHc-aKra3WlsRSFYmBFZ40nbyw0rJqjO7c/edit?usp=sharing" width="400px" height="600px">
+                        <iframe src="https://docs.google.com/document/d/1q5O46XCN97mrqGMLe3P16BtEJt6i9PtyqwwE3qF_F_w/edit?usp=sharing" width="400px" height="600px">
                             </iframe>
                             <button onclick="getElementById('idmessageteddyberlin').style.display='none'">close</button>
 
@@ -34844,7 +34962,7 @@ getTime(); /* Calls function immediately on load */
                         
 <br>
                         <section  style="display: none;"  id="idmessagesixfeetaboveandbreathingsummer"   >
-                        <iframe src="https://docs.google.com/document/d/1OSzNoC4OjJHc-aKra3WlsRSFYmBFZ40nbyw0rJqjO7c/edit?usp=sharing" width="400px" height="600px">
+                        <iframe src="https://docs.google.com/document/d/1az8jlKjBbkdRoDxEM1FPSrZCFq6TLGw2qaCVoxAStjE/edit?usp=sharing" width="400px" height="600px">
                             </iframe>
                             <button onclick="getElementById('idmessagesixfeetaboveandbreathingsummer').style.display='none'">close</button>
 
@@ -35004,7 +35122,7 @@ getTime(); /* Calls function immediately on load */
                         
 <br>
                         <section  style="display: none;"  id="idmessageshythomas"   >
-                        <iframe src="https://docs.google.com/document/d/1OSzNoC4OjJHc-aKra3WlsRSFYmBFZ40nbyw0rJqjO7c/edit?usp=sharing" width="400px" height="600px">
+                        <iframe src="https://docs.google.com/document/d/1xfyCfzuHt-13QQa5tKjdykWkJquqiqCsSezttqURaYM/edit?usp=sharing" width="400px" height="600px">
                             </iframe>
                             <button onclick="getElementById('idmessageshythomas').style.display='none'">close</button>
 
@@ -35164,7 +35282,7 @@ getTime(); /* Calls function immediately on load */
                         
 <br>
                         <section  style="display: none;"  id="idmessageshawnblack"   >
-                        <iframe src="https://docs.google.com/document/d/1OSzNoC4OjJHc-aKra3WlsRSFYmBFZ40nbyw0rJqjO7c/edit?usp=sharing" width="400px" height="600px">
+                        <iframe src="https://docs.google.com/document/d/1PYdIp5ZU7H9udon6VjrA2W-BvVsDikFWjoM0B9UJn2I/edit?usp=sharing" width="400px" height="600px">
                             </iframe>
                             <button onclick="getElementById('idmessageshawnblack').style.display='none'">close</button>
 
@@ -35324,7 +35442,7 @@ getTime(); /* Calls function immediately on load */
                         
 <br>
                         <section  style="display: none;"  id="idmessagesamorelove"   >
-                        <iframe src="https://docs.google.com/document/d/1OSzNoC4OjJHc-aKra3WlsRSFYmBFZ40nbyw0rJqjO7c/edit?usp=sharing" width="400px" height="600px">
+                        <iframe src="https://docs.google.com/document/d/10hww3AqZ7mt-VaARsLrDmX8-YiM5-NHZD0FyxmDThpc/edit?usp=sharing" width="400px" height="600px">
                             </iframe>
                             <button onclick="getElementById('idmessagesamorelove').style.display='none'">close</button>
 
@@ -35484,7 +35602,7 @@ getTime(); /* Calls function immediately on load */
                         
 <br>
                         <section  style="display: none;"  id="idmessagequtiacapozziello"   >
-                        <iframe src="https://docs.google.com/document/d/1OSzNoC4OjJHc-aKra3WlsRSFYmBFZ40nbyw0rJqjO7c/edit?usp=sharing" width="400px" height="600px">
+                        <iframe src="https://docs.google.com/document/d/1eO033LqvTmYG2-0z8SbM71l2Xv4gh9rgfwEmc1PVoRg/edit?usp=sharing" width="400px" height="600px">
                             </iframe>
                             <button onclick="getElementById('idmessagequtiacapozziello').style.display='none'">close</button>
 
@@ -35644,7 +35762,7 @@ getTime(); /* Calls function immediately on load */
                         
 <br>
                         <section  style="display: none;"  id="idmessagepropheticdelaine"   >
-                        <iframe src="https://docs.google.com/document/d/1OSzNoC4OjJHc-aKra3WlsRSFYmBFZ40nbyw0rJqjO7c/edit?usp=sharing" width="400px" height="600px">
+                        <iframe src="https://docs.google.com/document/d/1vfLehzCVoOWud43coE9fhtjGgIQw5AK1arBpvSt2ce0/edit?usp=sharing" width="400px" height="600px">
                             </iframe>
                             <button onclick="getElementById('idmessagepropheticdelaine').style.display='none'">close</button>
 
@@ -35804,7 +35922,7 @@ getTime(); /* Calls function immediately on load */
                         
 <br>
                         <section  style="display: none;"  id="idmessageparisevans"   >
-                        <iframe src="https://docs.google.com/document/d/1OSzNoC4OjJHc-aKra3WlsRSFYmBFZ40nbyw0rJqjO7c/edit?usp=sharing" width="400px" height="600px">
+                        <iframe src="https://docs.google.com/document/d/1KIHL9arDIldx_Lqd7ejuZP0nwzUwX99906cVDMz7nqU/edit?usp=sharing" width="400px" height="600px">
                             </iframe>
                             <button onclick="getElementById('idmessageparisevans').style.display='none'">close</button>
 
@@ -35873,11 +35991,11 @@ getTime(); /* Calls function immediately on load */
 <hr>
           <br>
 
-            <div class="col-lg-4" style="display: none; border: 2px solid green; border-top: 5px solid red; border-bottom: 5px solid red;" id="addtaneaavarner">
+            <div class="col-lg-4" style="display: none; border: 2px solid green; border-top: 5px solid red; border-bottom: 5px solid red;" id="addpropheticdelaine">
                 <div class="text-center card-box">
                     <div class="member-card pt-2 pb-2">
                         <div class="">
-                            <h1>Tanea A. Varner  - @taneaavarner | <a href="index.html" target="asewindow">nnn.taneaavarner.bc</a></h1>
+                            <h1>Prophetic Delaine  - @propheticdelaine | <a href="index.html" target="asewindow">nnn.propheticdelaine.bc</a></h1>
                             
                            <br>
                             <hr>
@@ -35959,14 +36077,14 @@ getTime(); /* Calls function immediately on load */
 
                         <br>
                                       
-                        <button style="background-color: var(--accent-button); border: 3px dashed var(--bg-page);" type="button" class="btn btn-primary mt-3 btn-rounded waves-effect w-md waves-light" onclick="getElementById('idmessagetaneaavarner').style.display='block'">Message Now</button>
+                        <button style="background-color: var(--accent-button); border: 3px dashed var(--bg-page);" type="button" class="btn btn-primary mt-3 btn-rounded waves-effect w-md waves-light" onclick="getElementById('idmessagepropheticdelaine').style.display='block'">Message Now</button>
 <br>
                         
 <br>
-                        <section  style="display: none;"  id="idmessagetaneaavarner"   >
-                        <iframe src="https://docs.google.com/document/d/1OSzNoC4OjJHc-aKra3WlsRSFYmBFZ40nbyw0rJqjO7c/edit?usp=sharing" width="400px" height="600px">
+                        <section  style="display: none;"  id="idmessagetpropheticdelaine"   >
+                        <iframe src="https://docs.google.com/document/d/17CzdA_Cw2XrmXymGKkaElamg1kMvPj_YqBdjF9LblQw/edit?usp=sharing" width="400px" height="600px">
                             </iframe>
-                            <button onclick="getElementById('idmessagetaneaavarner').style.display='none'">close</button>
+                            <button onclick="getElementById('idmessagepropheticdelaine').style.display='none'">close</button>
 
                             </section>
                         <!--
@@ -36124,7 +36242,7 @@ getTime(); /* Calls function immediately on load */
                         
 <br>
                         <section  style="display: none;"  id="idmessageomarjohnson"   >
-                        <iframe src="https://docs.google.com/document/d/1OSzNoC4OjJHc-aKra3WlsRSFYmBFZ40nbyw0rJqjO7c/edit?usp=sharing" width="400px" height="600px">
+                        <iframe src="https://docs.google.com/document/d/12fBVUc_Z18PBK8YbWku8VUZ6tAE8nHAJgrvT19Dwqs0/edit?usp=sharing" width="400px" height="600px">
                             </iframe>
                             <button onclick="getElementById('idmessageomarjohnson').style.display='none'">close</button>
 
@@ -36284,7 +36402,7 @@ getTime(); /* Calls function immediately on load */
                         
 <br>
                         <section  style="display: none;"  id="idmessageofficialdemii"   >
-                        <iframe src="https://docs.google.com/document/d/1OSzNoC4OjJHc-aKra3WlsRSFYmBFZ40nbyw0rJqjO7c/edit?usp=sharing" width="400px" height="600px">
+                        <iframe src="https://docs.google.com/document/d/1Idhckp11KP1Z3A3jQVBygOLQqtmoG94vCHqi6zV559o/edit?usp=sharing" width="400px" height="600px">
                             </iframe>
                             <button onclick="getElementById('idmessageofficialdemii').style.display='none'">close</button>
 
@@ -36444,7 +36562,7 @@ getTime(); /* Calls function immediately on load */
                         
 <br>
                         <section  style="display: none;"  id="idmessagemcmixson"   >
-                        <iframe src="https://docs.google.com/document/d/1OSzNoC4OjJHc-aKra3WlsRSFYmBFZ40nbyw0rJqjO7c/edit?usp=sharing" width="400px" height="600px">
+                        <iframe src="hhttps://docs.google.com/document/d/1BK9ayzgLVqAWZSzrgLz6hvuOrgIqKRl-ImlWBg-iKh0/edit?usp=sharing" width="400px" height="600px">
                             </iframe>
                             <button onclick="getElementById('idmessagemcmixson').style.display='none'">close</button>
 
@@ -36604,7 +36722,7 @@ getTime(); /* Calls function immediately on load */
                         
 <br>
                         <section  style="display: none;"  id="idmessagemarsvsvenus"   >
-                        <iframe src="https://docs.google.com/document/d/1OSzNoC4OjJHc-aKra3WlsRSFYmBFZ40nbyw0rJqjO7c/edit?usp=sharing" width="400px" height="600px">
+                        <iframe src="https://docs.google.com/document/d/1MpGGWdJ4xzUPhj7RTnFMw1hB0OrbtB3f9262CQD08mw/edit?usp=sharing" width="400px" height="600px">
                             </iframe>
                             <button onclick="getElementById('idmessagemarsvsvenus').style.display='none'">close</button>
 
